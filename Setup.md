@@ -13,3 +13,12 @@ Execute the following tasks before starting the experiment:
 
 `cd node-agent; npm install`
 
+The do_run.sh script should run all the stages of an experiment. However, there is a synchronization problem between the python script that is collection the MAC addresses of the deployed VMs and the installation of the node agent stage. Thus, run these two commands first and the proceed with running the script.
+
+`node app.js boostrap`
+
+`python get_macs.py`
+
+`./do_run.sh`
+
+IMPORTANT: You need to upload a public ssh key to the VMs before trying to install the node-agent on the VMs.
