@@ -7,6 +7,8 @@ To get an experiment running on GCP follow the next steps:
 
 Execute the following tasks before starting the experiment:
 `cd node-manager; npm install`
+
 `cd node-manager; pip3 install -r requirements.txt`
+
 `cd node-agent; npm install`
 
