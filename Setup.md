@@ -26,4 +26,4 @@ The do_run.sh script should run all the stages of an experiment. However, there 
 You need to upload a public ssh key to the VMs before trying to install the node-agent on the VMs.
 The way to upload the key is by running the _add_ssh_key.sh_ script in the node-manager directory having the username you want to be associated with that key as an argument. After performing this step, go to line 45 in the file _02_agent.js_ and change the value for the ansible-playbook argument _--public-key_ to the name of your key (TODO: make this a configuration option or environment variable in the future).
 
-The _ansible_user_ inventory variable needs to have the same value as the user specified for the comment option (-C) when generation the ssh key before running the agent playbook.
+The _ansible_user_ inventory variable needs to have the same value as the user specified for the comment option (-C) when generation the ssh key before running the agent playbook. Use the name _ubuntu_ for now.
