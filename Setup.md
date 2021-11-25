@@ -23,4 +23,4 @@ The do_run.sh script should run all the stages of an experiment. However, there 
 
 **IMPORTANT:** 
 You need to upload a public ssh key to the VMs before trying to install the node-agent on the VMs.
-The way to upload the key is by running the add_ssh_key.sh script in the node-manager directory having the username you want to be associated with that key as an argument. After performing this step, go to line 45 in the file 02_agent.js and change the value for the ansible-playbook argument --public-key to the name of your key (TODO: make this a configuration option or environment variable in the future).
+The way to upload the key is by running the _add_ssh_key.sh_ script in the node-manager directory having the username you want to be associated with that key as an argument. After performing this step, go to line 45 in the file _02_agent.js_ and change the value for the ansible-playbook argument _--public-key_ to the name of your key (TODO: make this a configuration option or environment variable in the future).
