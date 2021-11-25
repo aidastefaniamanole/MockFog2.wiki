@@ -19,6 +19,8 @@ The do_run.sh script should run all the stages of an experiment. However, there 
 
 `python get_macs.py`
 
+`./add_ssh_key.sh ubuntu`
+
 `./do_run.sh`
 
 **IMPORTANT:**
