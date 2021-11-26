@@ -1,3 +1,5 @@
+First, switch to the gcloud branch, the proceed with the rest of the setup.
+
 To get an experiment running on GCP follow the next steps:
 1. Create the following directory node-manager/run
 2. Copy the contents of the folder node-manager/run-gpc to the run directory just created
