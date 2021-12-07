@@ -2,7 +2,7 @@ First, switch to the gcloud branch, then proceed with the rest of the setup.
 
 To get an experiment running on GCP follow the next steps:
 1. Create the following directory node-manager/run/config
-2. Copy the contents of the folder node-manager/run-gpc/config to the run directory just created
+2. Copy the contents of the folder node-manager/run-fogdatabench/config to the run directory just created
 3. In gcp/project settings/service accounts, download a ssh key for the service account used for the project, save it as /MockFog2/node-manager/fogdatabench21_cred.json (this will need to be added to gitignore)
 4. Update the gcp configuration in the infrastructure file (MockFog2/node-manager/run/config/infrastructure.jsonc) with your project name, region, zone, etc. Update "gcp_cred_file" value with the path location of /MockFog2/node-manager/fogdatabench21_cred.json in your machine 
 
